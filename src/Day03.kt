@@ -1,6 +1,3 @@
-import com.sun.tools.javac.jvm.ByteCodes.ret
-import kotlin.math.min
-
 fun main() = Day03.main()
 
 object Day03 {
