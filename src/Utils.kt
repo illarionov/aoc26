@@ -6,6 +6,8 @@ import kotlin.io.path.readText
  */
 fun readInput(name: String) = Path("src/$name.txt").readText().trim().lines()
 
+fun readString(name: String) = Path("src/$name.txt").readText().trim()
+
 /**
  * The cleaner shorthand for printing output.
  */
